@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sade Tribute</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<main id="stage">
+  <div id="scene">
+    <div class="album" id="love">
+      <div class="unit" id="unitLove">
+      <div class="record" id="record" aria-hidden="true"><div class="press"><div class="label"></div></div></div>
+      <button class="jacket" id="start" aria-label="Tocar Like a Tattoo"><img src="capa.png" alt="Love Deluxe" draggable="false"></button>
+      </div>
+    </div>
+    <div class="album crime" id="promise" hidden>
+      <div class="unit" id="unitCrime">
+      <div class="record" id="discCrime" aria-hidden="true"><div class="press"><div class="label"></div></div></div>
+      <button class="jacket" id="playCrime" aria-label="Tocar Is It a Crime"><img src="is-it-a-crime.png" alt="Promise" draggable="false"></button>
+      </div>
+    </div>
+  </div>
+  <section id="lyrics" aria-label="Letra"></section>
+  <nav id="shelf" aria-label="Escolher capa">
+    <button id="prev" aria-label="Capa anterior" aria-keyshortcuts="ArrowLeft"><svg aria-hidden="true" viewBox="0 0 18 32"><path d="M16 2 2 16l14 14"/></svg></button>
+    <button id="next" aria-label="Próxima capa" aria-keyshortcuts="ArrowRight"><svg aria-hidden="true" viewBox="0 0 18 32"><path d="M2 2l14 14L2 30"/></svg></button>
+  </nav>
+  <span id="selection" role="status" aria-atomic="true"></span>
+  <div id="controls" hidden>
+    <button id="back">← Voltar</button><em id="title"></em><button id="pause">Pausar</button>
+  </div>
+  <p id="error" role="alert"></p>
+  <div id="sound">
+    <button id="volumeButton" aria-label="Volume" title="Volume" aria-expanded="false" aria-controls="volumePanel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path id="silent" d="m16 10 5 5m0-5-5 5"/></svg>
+    </button>
+    <div id="volumePanel" hidden><input type="range" id="volume" min="0" max="100" step="1" value="100" aria-label="Volume da música" aria-valuetext="100%"></div>
+  </div>
+</main>
+<audio id="audio" src="musica.mp3" preload="auto"></audio>
+<script src="script.js"></script>
+</body></html>
